@@ -8,6 +8,8 @@ Bar graph:
 4. <img width="1492" height="829" alt="image" src="https://github.com/user-attachments/assets/f1285b37-2fc2-4941-accd-6a616c93e192" />
 5. horizantal
 6. <img width="1844" height="829" alt="image" src="https://github.com/user-attachments/assets/d26cbf9f-f56f-4339-9f57-4e61f08b5c87" />
+7. <img width="1844" height="829" alt="image" src="https://github.com/user-attachments/assets/ce43b995-b777-4e13-95e9-d1d55bb47007" />
+
 
 
 
